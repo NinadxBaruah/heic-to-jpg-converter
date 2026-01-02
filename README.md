@@ -1,36 +1,29 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# HEIC to JPG Converter
 
-## Getting Started
+**Convert HEIC images to JPG instantly with high quality.**  
+Secure, fast, and free. No software installation required.
 
-First, run the development server:
+[**Start Converting Now**](https://www.heic.me/en/to-jpg)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Why use this HEIC to JPG Converter?
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+If you have photos from an iPhone or iPad, they are likely in the **HEIC format**. Many devices and websites (like Windows or older browsers) cannot open these files. This tool solves that problem by converting your `.heic` files into standard `.jpg` images that work everywhere.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Key Features
+- **100% Free & Unlimited**: Convert as many photos as you need without cost.
+- **Privacy First**: Your photos are processed securely. We do not store your personal images.
+- **High Quality**: Get crisp, clear JPGs without quality loss.
+- **Instant Speed**: Experience lightning-fast conversions directly in your browser.
+- **No Sign-up Required**: Just drag, drop, and download.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## How to Convert HEIC to JPG
 
-## Learn More
+1. **Upload**: Drag and drop your HEIC file or click to select from your device.
+2. **Convert**: The tool automatically processes your image.
+3. **Download**: Save your new JPG file instantly.
 
-To learn more about Next.js, take a look at the following resources:
+## About
+This project provides a seamless solution for users searching for "HEIC to JPG", "HEIC converter", or "iPhone photo converter". It is designed to be lightweight and extremely user-friendly.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+[Live Tool](https://www.heic.me/en/to-jpg)
